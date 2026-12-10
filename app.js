@@ -63,7 +63,7 @@
           obs.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
     revealEls.forEach((el) => revObs.observe(el));
   }
 
@@ -99,63 +99,63 @@
         'Cross-check temporary contractor badge expiry before entry.',
         'Escort or log visitors cleanly with exact entry/exit timestamps.'
       ],
-      alignment: 'Direct alignment with Military Police Access Control duties in Taif (Sep 2019 – Oct 2021) and continuous front-line gate security in Qassim (Mar 2024 – Present).'
+      alignment: 'Direct alignment with entry-document review in Taif (Sep 2019 – Oct 2021) and current gate access guard duties in Qassim (Mar 2024 – Present).'
     },
     gateB: {
       code: 'SECTOR 02 // GATE B CARGO BAY',
-      title: 'Gate B — Heavy Cargo, Vehicles & Materials Inspection',
-      badge: '2.5 YRS LOGISTICS',
-      summary: 'Controls inbound supply trucks and outbound property movements, verifying shipping manifests, vehicle permits, borrowed tools, and physical compartments before clearance.',
-      sla: '100% Manifest Match',
-      rule: 'Signed Property Pass Req.',
+      title: 'Gate B — Heavy Cargo, Vehicles & Materials Screening',
+      badge: '2.5 YRS SUPPLY EXP',
+      summary: 'Target industrial workflow: controls inbound supply trucks and outbound property movements by matching shipping vouchers, vehicle passes, and compartments.',
+      sla: 'Voucher Match Req.',
+      rule: 'Supervisor Escalation',
       checks: [
-        'Audit physical cargo load against approved material/shipping manifest.',
-        'Verify authorized property removal permits for tools, spares, and samples.',
-        'Conduct systematic trunk, cab, and under-chassis safety screening.'
+        'Audit physical cargo load against approved material/shipping voucher.',
+        'Verify authorized property removal passes before vehicle release.',
+        'Conduct systematic trunk, cab, and load safety inspection per site protocol.'
       ],
-      alignment: 'Proven across 2.5 years as Supply, Materials Inspection & Security Logistics Clerk (Oct 2021 – Mar 2024) managing controlled audit registers and inbound/outbound freight.'
+      alignment: 'Transfers 2.5 years of Supply & Materials Custody Clerk experience (Oct 2021 – Mar 2024)—inspecting shipments against supply vouchers and logging custody registers—into industrial cargo gate workflows.'
     },
     northPerimeter: {
       code: 'SECTOR 03 // NORTH PERIMETER',
       title: 'North Perimeter — Fence Line & Mobile Patrol Corridor',
-      badge: '24/7 ACTIVE PATROL',
-      summary: 'Protects outer boundary integrity through timed vehicle and foot patrols along supervisor routes, checking fence tension, perimeter lighting, and intrusion sensors.',
-      sla: '45 min patrol cycle',
+      badge: 'CURRENT FIELD DUTIES',
+      summary: 'Protects outer boundary integrity through timed vehicle and foot patrols along supervisor routes, checking fence tension, perimeter lighting, and gates.',
+      sla: 'Scheduled Rounds',
       rule: 'Immediate Escalation',
       checks: [
-        'Verify fence integrity, gate padlocks, and perimeter floodlighting.',
-        'Spot-check blind corners and buffer corridors for unfamiliar activity.',
-        'Escalate any fence breach or loitering immediately per security SSOP.'
+        'Verify fence integrity, gate padlocks, and perimeter lighting.',
+        'Spot-check blind corners and boundary lanes for irregular activity.',
+        'Report and escalate any anomaly or unauthorized access to the shift supervisor.'
       ],
-      alignment: 'Executed daily as Field Security & Perimeter Patrol Specialist (Mar 2024 – Present) and reinforced by Internal Security Operations Instructor training (Jun 2022).'
+      alignment: 'Executed directly as Field Security & Perimeter Patrol Specialist (Mar 2024 – Present) and reinforced by Internal Security Operations Instructor training (Jun 2022).'
     },
     tankFarm: {
-      code: 'SECTOR 04 // ZONE C UTILITIES',
-      title: 'Zone C — Process Utilities & Critical Tank Farm',
-      badge: 'HIGH COMPLIANCE',
-      summary: 'Safeguards critical industrial assets, utility corridors, and storage facilities from unauthorized access, sabotage, safety violations, or undocumented maintenance activity.',
-      sla: 'Dual-Auth Access',
-      rule: 'Hot-Work & Entry Permit',
+      code: 'SECTOR 04 // ZONE C INDUSTRIAL ASSET',
+      title: 'Zone C — Restricted Plant Utilities & Storage Buffer (Target Scope)',
+      badge: 'TARGET INDUSTRIAL PROTOCOL',
+      summary: 'Synthetic industrial plant illustration showing restricted-area permit checks, asset protection, and patrol vigilance around sensitive process areas.',
+      sla: 'Permit Required',
+      rule: 'Work-Permit Verification',
       checks: [
         'Confirm specialized zone clearance and valid work permit prior to access.',
-        'Monitor parked service vehicles and equipment near critical piping.',
-        'Log hazard observations and boundary checks directly in shift registers.'
+        'Monitor service vehicles and equipment near restricted process units.',
+        'Log boundary checks and safety observations directly in shift registers.'
       ],
-      alignment: 'Built on seven years of disciplined protection of restricted areas, utilities, and equipment in the Saudi Arabian National Guard.'
+      alignment: 'Builds on 7+ years of uniformed discipline guarding entrances and restricted facilities in the Saudi Arabian National Guard, ready to apply to industrial plant protection standards.'
     },
-    commandHub: {
-      code: 'SECTOR 05 // COMMAND & ARCHIVE',
-      title: 'Security Command Hub — Handovers & Confidential Logs',
-      badge: 'ZERO LEAK STANDARD',
-      summary: 'Maintains incident registers, lost-and-found safekeeping, shift handover continuity, and confidential bilingual reporting between front-line teams and plant leadership.',
-      sla: '100% Shift Traceability',
-      rule: 'Strict Confidentiality',
+    handoverDesk: {
+      code: 'SECTOR 05 // REGISTERS & HANDOVER',
+      title: 'Shift Handover & Register Desk — Logs & Escalation',
+      badge: 'STRICT CONFIDENTIALITY',
+      summary: 'Maintains daily visitor logs, incident records, shift handover continuity, and clear reporting between front-line posts and shift supervisors.',
+      sla: 'End-of-Shift Handover',
+      rule: 'Confidential Custody',
       checks: [
-        'Compile clean end-of-shift briefing covering passes, holds, and patrols.',
-        'Maintain locked/encrypted custody of confidential incident & visitor registers.',
-        'Standardize bilingual escalation summaries for swift supervisor review.'
+        'Compile clear end-of-shift briefing covering visits, incidents, and holds.',
+        'Maintain locked/controlled custody of confidential visitor & occurrence registers.',
+        'Route irregular entries or documentation mismatches swiftly to supervisors.'
       ],
-      alignment: 'Combines hands-on correspondence & personnel-file administration with BBA Information Systems training for structured audit-ready reporting.'
+      alignment: 'Combines hands-on correspondence, attendance, and confidential register administration (Taif & Qassim) with BBA training in structured organizational records.'
     }
   };
 
@@ -633,76 +633,7 @@
   updatePassPreview();
   renderGateTable();
 
-  // 6. Commercial Feasibility 5-Year SVG Curve
-  const FEASIBILITY_YEARS = [
-    { yr: 0, tag: 'YEAR 00 // INITIAL CAPITAL OUTLAY', rev: 'SAR 0.00M', margin: 'N/A', cum: '-SAR 0.85M', note: 'Initial industrial capital deployment, equipment sizing, and facility mobilization phase.' },
-    { yr: 1, tag: 'YEAR 01 // INITIAL OPERATIONS', rev: 'SAR 0.92M', margin: '15.7%', cum: '-SAR 0.52M', note: 'Positive operational launch capturing core regional demand while recovering initial capex.' },
-    { yr: 2, tag: 'YEAR 02 // APPROACHING PAYBACK CROSSOVER', rev: 'SAR 1.18M', margin: '26.4%', cum: '-SAR 0.14M', note: 'Full breakeven reached cleanly at Year 2.5 before accelerating to SAR 1.43M NPV by Year 5.' },
-    { yr: 3, tag: 'YEAR 03 // NET POSITIVE ACCUMULATION', rev: 'SAR 1.46M', margin: '33.8%', cum: '+SAR 0.42M', note: 'Capital fully recovered mid-year; fixed cost leverage boosts recurring net cash generation.' },
-    { yr: 4, tag: 'YEAR 04 // SCALE EFFICIENCY', rev: 'SAR 1.72M', margin: '38.2%', cum: '+SAR 1.05M', note: 'Sustained capacity optimization across core accounts expands operating margin toward 40%.' },
-    { yr: 5, tag: 'YEAR 05 // MATURE VALUE HORIZON', rev: 'SAR 1.98M', margin: '41.1%', cum: '+SAR 1.78M', note: 'Full five-year horizon delivers SAR 1.43M Net Present Value and 62.5% Internal Rate of Return.' }
-  ];
-
-  const yearBtns = Array.from(document.querySelectorAll('.year-btn'));
-  function renderCashflow(selectedYr) {
-    const svg = document.getElementById('cashflowSvg');
-    const activeData = FEASIBILITY_YEARS[selectedYr] || FEASIBILITY_YEARS[2];
-
-    document.getElementById('yrTag').textContent = activeData.tag;
-    document.getElementById('yrRev').textContent = activeData.rev;
-    document.getElementById('yrMargin').textContent = activeData.margin;
-    document.getElementById('yrCum').textContent = activeData.cum;
-    document.getElementById('yrNote').textContent = activeData.note;
-    yearBtns.forEach((b) => b.classList.toggle('active', parseInt(b.dataset.year, 10) === selectedYr));
-
-    if (!svg) return;
-    const vals = [-0.85, -0.52, -0.14, 0.42, 1.05, 1.78];
-    const w = 560, h = 230, padL = 52, padR = 26, padT = 22, padB = 34;
-    const plotW = w - padL - padR;
-    const plotH = h - padT - padB;
-    const minY = -1.1, maxY = 2.0;
-
-    const mapY = (v) => padT + plotH * (1 - (v - minY) / (maxY - minY));
-    const mapX = (i) => padL + (plotW / 5) * i;
-
-    const zeroY = mapY(0);
-    const pts = vals.map((v, i) => ({ x: mapX(i), y: mapY(v), i, v }));
-    const pathD = pts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' ');
-    const paybackX = mapX(2.5);
-
-    const nodes = pts.map((p) => {
-      const isActive = p.i === selectedYr;
-      return `
-        <g class="cf-pt" data-yr="${p.i}" style="cursor:pointer;">
-          <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isActive ? 7 : 4.5}" fill="${isActive ? '#C45B12' : '#0B6B53'}" stroke="#FFFFFF" stroke-width="2"/>
-          <text x="${p.x.toFixed(1)}" y="${h - 10}" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="${isActive ? '#111820' : '#5F6B79'}" font-weight="${isActive ? '700' : '400'}">Y${p.i}</text>
-        </g>
-      `;
-    }).join('');
-
-    svg.innerHTML = `
-      <line x1="${padL}" y1="${mapY(-0.5).toFixed(1)}" x2="${w - padR}" y2="${mapY(-0.5).toFixed(1)}" stroke="#E6E3DA" stroke-width="1"/>
-      <line x1="${padL}" y1="${mapY(1.0).toFixed(1)}" x2="${w - padR}" y2="${mapY(1.0).toFixed(1)}" stroke="#E6E3DA" stroke-width="1"/>
-      <line x1="${padL}" y1="${zeroY.toFixed(1)}" x2="${w - padR}" y2="${zeroY.toFixed(1)}" stroke="#9CA8B5" stroke-width="1.3" stroke-dasharray="4 4"/>
-      <line x1="${paybackX.toFixed(1)}" y1="${padT}" x2="${paybackX.toFixed(1)}" y2="${padT + plotH}" stroke="#C45B12" stroke-width="1.3" stroke-dasharray="3 3"/>
-      <text x="${(paybackX + 6).toFixed(1)}" y="${padT + 14}" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#C45B12" font-weight="600">PAYBACK 2.5 YRS</text>
-      <text x="${padL - 8}" y="${(zeroY + 4).toFixed(1)}" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5F6B79">0M</text>
-      <text x="${padL - 8}" y="${(mapY(1.0) + 4).toFixed(1)}" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5F6B79">+1.0M</text>
-      <path d="${pathD}" fill="none" stroke="#0B6B53" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      ${nodes}
-    `;
-
-    svg.querySelectorAll('.cf-pt').forEach((pt) => {
-      pt.addEventListener('click', () => renderCashflow(parseInt(pt.dataset.yr, 10)));
-    });
-  }
-
-  yearBtns.forEach((btn) => {
-    btn.addEventListener('click', () => renderCashflow(parseInt(btn.dataset.year, 10)));
-  });
-  renderCashflow(2);
-
-  // 7. Copy Email Button
+  // 6. Copy Email Button
   const copyBtn = document.getElementById('copyEmailBtn');
   if (copyBtn) {
     copyBtn.addEventListener('click', async () => {
