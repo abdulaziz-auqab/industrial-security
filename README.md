@@ -1,6 +1,9 @@
-# Industrial Security & Operations Portfolio
+# Industrial Security & Operations Showcase
 
-Dedicated portfolio highlighting 7+ years of progressive industrial security, gate access control, materials/vehicle inspection, perimeter patrol discipline, and BBA analytical foundations by **Abdulaziz Auqab Alharbi**.
+Interactive front-end showcase demonstrating industrial facility perimeter mapping, operational telemetry visualization, and SSOP access-control workflow simulation.
 
-- Live URL: `https://abdulaziz-auqab.github.io/industrial-security/`
-- Interactive demos (`SSOP Gate-Pass & Vehicle Inspection Console` and `Shift Handover & Patrol KPI Monitor`) run exclusively on synthetic sample data in the browser.
+- **Live Demo:** https://abdulaziz-auqab.github.io/industrial-security/
+- **Interactive Modules:**
+  - Facility Perimeter Blueprint & Checkpoint Zoning (SVG)
+  - 24-Hour Operational & Shift Handover Telemetry Dashboard
+  - SSOP Gate-Pass & Vehicle Inspection Console (runs exclusively on synthetic sample data in the browser)
